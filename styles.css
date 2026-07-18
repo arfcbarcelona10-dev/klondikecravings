@@ -305,6 +305,10 @@ button {
   box-shadow: var(--shadow-gold);
 }
 
+.site-nav .nav-directions-mobile {
+  display: none;
+}
+
 .button--glass {
   color: var(--cream);
   background: rgba(245, 239, 226, 0.08);
@@ -461,6 +465,10 @@ body.is-loaded .hero__title span {
   align-items: center;
   gap: 0.8rem;
   margin-top: 1.8rem;
+}
+
+.hero-action-mobile {
+  display: none;
 }
 
 .hero-card {
@@ -1396,8 +1404,7 @@ body.is-loaded .hero__title span {
     display: grid;
   }
 
-  .site-nav,
-  .header-actions {
+  .site-nav {
     position: fixed;
     right: 1rem;
     left: 1rem;
@@ -1427,19 +1434,18 @@ body.is-loaded .hero__title span {
     border-bottom: 0;
   }
 
-  .header-actions {
-    top: 418px;
-    display: grid;
-    gap: 0.8rem;
-    padding: 1rem;
-    background: rgba(12, 20, 26, 0.94);
-    border: 1px solid rgba(245, 239, 226, 0.14);
-    border-radius: var(--radius);
-    backdrop-filter: blur(20px);
+  .site-nav .nav-directions-mobile {
+    display: inline-flex;
+    width: 100%;
+    margin-top: 0.8rem;
+    border-bottom: 0;
   }
 
-  .site-header.nav-open .site-nav,
-  .site-header.nav-open .header-actions {
+  .header-actions {
+    display: none;
+  }
+
+  .site-header.nav-open .site-nav {
     visibility: visible;
     opacity: 1;
     transform: translateY(0);
@@ -1532,6 +1538,14 @@ body.is-loaded .hero__title span {
   .button,
   .order-link {
     width: 100%;
+  }
+
+  .hero-action-desktop {
+    display: none;
+  }
+
+  .hero-action-mobile {
+    display: inline-flex;
   }
 
   .hero-card {
